@@ -13,9 +13,8 @@ export class CreateUserDto {
     @MinLength(8)
     password:string;
 
-    @IsPhoneNumber('NP')
+    @IsString()
     @IsNotEmpty()
-    @MinLength(10)
-    phonenumber:string;
+    confirmPassword:string;
 
 }

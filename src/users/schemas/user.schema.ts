@@ -10,9 +10,7 @@ export class User{
     email:string;
 
     @Prop({required:true})
-    passwordHas:string;
+    passwordHash:string;
 
-    @Prop({required:true})
-    phoneNumber:string;
 }
 export const UserSchema = SchemaFactory.createForClass(User);
